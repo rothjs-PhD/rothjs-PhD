@@ -1,6 +1,7 @@
 - 👋 Hi, I’m @rothjs-PhD
-- I’m an MD/PhD student interested in the splicing of pre-mRNA, the role(s) of protein arginine methylation, and the clinical implications of altered splicing
-- Reach me at jacob.roth@einsteinmed.edu
+- I love exploring the world around me and am captivated by asking “why.” I am not satisfied by simple answers; I love challenges and approach each new problem as a puzzle waiting to be solved.
+- Throughout my PhD, I studied Protein Arginine Methyltransferase 5 (PRMT5), a cell-essential protein that is often over-expressed in cancer and thus a target of multiple clinical-stage chemotherapies. I discovered that PRMT5 is required for histone protein regulation, potentially by mediating a direct feedback loop via methylation of non-nucleosomal histone H4.
+- Reach me at jacob.roth@einsteinmed.edu - lets chat!
 
 <!---
 rothjs-PhD/rothjs-PhD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
